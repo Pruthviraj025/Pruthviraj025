@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Pruthviraj (PTVRJ)</h1>
+<h1 align="center">Hi, I'm Pruthviraj </h1>
 
 <p align="center">
   Computer Science Student · Competitive Programmer ·Web and ML Developer
