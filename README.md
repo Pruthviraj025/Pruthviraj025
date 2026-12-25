@@ -1,17 +1,30 @@
+<h1 align="center">Hi, I'm Pruthviraj (PTVRJ)</h1>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0205,100:e60026&height=200&section=header&text=Hey,%20I'm%20PTVRJ&fontSize=50&fontColor=ffffff&animation=fadeIn" />
+  Computer Science Student · Competitive Programmer ·Web and ML Developer
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF2E4C&center=true&vCenter=true&width=650&lines=CSE+student+%26+Competitive+Programmer;Full-stack+%7C+ML+%7C+System+Design;Building+things+every+day" />
+  <a href="https://github.com/Pruthviraj025">GitHub</a> ·
+  <a href="https://codeforces.com/profile/Pruthviraj_">Codeforces</a> ·
+  <a href="https://leetcode.com/u/pruthviraj025">LeetCode</a> ·
+  <a href="mailto:ptvrj25@gmail.com">Email</a>
 </p>
 
+---
+
+### About
+I'm a Computer Science; Engineering student focused on **competitive programming**, **web development** and **machine learning**. I enjoy building practical, reliable tools and sharpening problem-solving skills every day.
+
+---
+
+
+### Tech Stack
 
 <p align="center">
-  <img src="assets/demo.gif" width="700" alt="Demo" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,react,vite,nodejs,express,mongodb,postgres" alt="Tech Stack" />
 </p>
 
-
-## Tech Arsenal
-
-![](https://skillicons.dev/icons?i=react,nodejs,express,mongodb,postgres,python,cpp,js,vite)
+- **Languages:** C++, Python, JavaScript
+- **Frontend:** React, Vite
+- **Backend &amp; Databases:** Node.js, Express, MongoDB, PostgreSQL
